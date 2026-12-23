@@ -1,0 +1,273 @@
+/*
+ * GPSR: products missing data, companies, the tab in the product, brands and categories.
+ * Header, tabs and cards come from admin-settings.css (shared Wtyczkownia style).
+ */
+
+/* ---------------------------------------------------------------- cards (same look as the settings sections) */
+
+.wtyczk-wrap .wtyg-card {
+	margin: 20px 0 0;
+	padding: 16px var(--wz-pad);
+	background: #fff;
+	border: 1px solid var(--wz-line);
+	border-radius: 8px;
+}
+
+.wtyczk-wrap .wtyg-card__title {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin: 0 0 12px;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.wtyczk-wrap .wtyg-back {
+	margin: 16px 0 0;
+}
+
+.wtyczk-wrap .wtyg-back a {
+	text-decoration: none;
+}
+
+/* ---------------------------------------------------------------- notices (under the tabs) */
+
+.wtyczk-wrap > .notice,
+.wtyczk-wrap > .updated,
+.wtyczk-wrap > .error {
+	margin: 20px 0 0;
+}
+
+/* ---------------------------------------------------------------- list */
+
+.wtyczk-wrap .wtyg-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	margin-bottom: 14px;
+}
+
+.wtyczk-wrap .wtyg-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 0;
+}
+
+.wtyczk-wrap .wtyg-filters a {
+	padding: 4px 10px;
+	border: 1px solid var(--wz-line);
+	border-radius: 999px;
+	color: var(--wz-muted);
+	font-size: 12px;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.wtyczk-wrap .wtyg-filters a:hover {
+	color: #1d2327;
+}
+
+.wtyczk-wrap .wtyg-filters a.is-active {
+	border-color: #1d2327;
+	background: #1d2327;
+	color: #fff;
+}
+
+.wtyczk-wrap .wtyg-filters .count {
+	opacity: .7;
+	font-weight: 400;
+}
+
+.wtyczk-wrap .wtyg-search {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.wtyczk-wrap .wtyg-search input[type="search"] {
+	min-width: 240px;
+}
+
+.wtyczk-wrap .wtyg-table-wrap {
+	overflow-x: auto;
+}
+
+.wtyczk-wrap .wtyg-table {
+	border: 1px solid var(--wz-line);
+	border-radius: 6px;
+	box-shadow: none;
+}
+
+.wtyczk-wrap .wtyg-table th {
+	color: var(--wz-muted);
+	font-weight: 600;
+}
+
+.wtyczk-wrap .wtyg-table td {
+	vertical-align: middle;
+}
+
+.wtyczk-wrap .wtyg-table .row-title {
+	font-weight: 600;
+}
+
+.wtyczk-wrap .wtyg-empty {
+	padding: 28px 10px;
+	color: var(--wz-muted);
+	text-align: center;
+}
+
+.wtyczk-wrap .wtyg-pages {
+	margin-top: 12px;
+}
+
+.wtyg-muted {
+	color: #646970;
+}
+
+/* ---------------------------------------------------------------- labels */
+
+.wtyg-status {
+	display: inline-block;
+	padding: 1px 8px;
+	border-radius: 4px;
+	background: #f0f0f1;
+	color: #1d2327;
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1.8;
+	white-space: nowrap;
+}
+
+.wtyg-status--sale { background: #ffe5d6; color: #8a3200; }
+.wtyg-status--lowest { background: #d1f2d9; color: #135e24; }
+.wtyg-status--check { background: #fff3cd; color: #6b4e00; }
+
+.wtyg-status--ok { background: #d1f2d9; color: #135e24; }
+
+.wtyczk-wrap .wtyg-card__title .wtyg-status { font-size: 12px; }
+
+.wtyczk-wrap .wtyg-card__link {
+	margin-left: auto;
+	font-weight: 400;
+}
+
+.wtyczk-wrap .wtyg-card .description {
+	margin: 0 0 12px;
+}
+
+.wtyczk-wrap .wtyg-card .form-table {
+	margin: 0;
+}
+
+.wtyczk-wrap .wtyg-actions a {
+	margin-right: 10px;
+}
+
+.wtyczk-wrap .wtyg-actions .wtyg-delete {
+	color: #b32d2e;
+}
+
+/* ---------------------------------------------------------------- product, variations, brands and categories */
+
+.wtyg-panel .wtyg-intro {
+	margin: 9px 12px;
+	color: #646970;
+}
+
+.wtyg-panel .wtyg-field textarea {
+	width: 50%;
+	min-height: 80px;
+}
+
+.wtyg-panel .wtyg-field .description,
+.wtyg-variation .description {
+	display: block;
+	clear: both;
+	margin: 4px 0 0;
+}
+
+.wtyg-panel .wtyg-field--checkbox .description {
+	display: inline;
+	margin-left: 6px;
+}
+
+.wtyg-panel .wtyg-field--files .wtyg-files,
+.wtyg-panel .wtyg-field--multi .wtyg-multi {
+	display: block;
+	overflow: hidden;
+}
+
+.wtyg-state {
+	margin: 9px 12px;
+	padding: 8px 12px;
+	border-left: 3px solid #dba617;
+	border-radius: 4px;
+	background: #fcf9e8;
+}
+
+.wtyg-state--ok {
+	border-color: #00a32a;
+	background: #edfaef;
+}
+
+.wtyg-state--info {
+	border-color: #8c8f94;
+	background: #f6f7f7;
+}
+
+.wtyg-files__list {
+	margin: 0 0 8px;
+}
+
+.wtyg-files__list li {
+	margin: 0 0 4px;
+}
+
+.wtyg-files__remove {
+	color: #b32d2e !important;
+}
+
+.wtyg-inherited {
+	color: #646970;
+	font-style: italic;
+}
+
+.wtyg-multi__item {
+	display: inline-flex !important;
+	float: none !important;
+	align-items: center;
+	gap: 4px;
+	width: auto !important;
+	margin: 0 14px 6px 0 !important;
+}
+
+.wtyg-multi__item input {
+	margin: 0 !important;
+}
+
+.wtyg-variation {
+	clear: both;
+	padding-top: 6px;
+	border-top: 1px solid #eee;
+}
+
+.wtyg-variation select,
+.wtyg-variation textarea,
+.wtyg-variation input[type="text"] {
+	width: 100%;
+}
+
+.wtyg-term-title {
+	margin: 24px 0 4px;
+}
+
+.wtyg-term-field textarea,
+.wtyg-term-field select {
+	width: 95%;
+	max-width: 40em;
+}

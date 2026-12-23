@@ -1,0 +1,567 @@
+# Copyright (C) 2026 Wtyczkownia
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-21T11:21:47+00:00\n"
+"Project-Id-Version: Wtyczkownia - Product Safety (GPSR) for WooCommerce 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wtyczkownia-gpsr\n"
+"X-Domain: wtyczkownia-gpsr\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: wtyczkownia-gpsr.php:3
+msgid "Wtyczkownia - Product Safety (GPSR) for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wtyczkownia-gpsr.php:4
+msgid "https://wtyczkownia.pl/wtyczki/gpsr-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: wtyczkownia-gpsr.php:5
+msgid "EU General Product Safety Regulation (GPSR) for WooCommerce: manufacturer, responsible person in the EU, importer, product identification, safety warnings and documents on every product page. Set them once for a brand, a category or the whole shop."
+msgstr ""
+
+#. Author of the plugin
+#: wtyczkownia-gpsr.php:10
+msgid "Wtyczkownia"
+msgstr ""
+
+#. Author URI of the plugin
+#: wtyczkownia-gpsr.php:11
+msgid "https://wtyczkownia.pl/"
+msgstr ""
+
+#: includes/class-admin.php:48
+#: includes/class-settings-page.php:22
+msgid "GPSR"
+msgstr ""
+
+#: includes/class-admin.php:100
+msgid "Products"
+msgstr ""
+
+#: includes/class-admin.php:101
+#: includes/class-admin.php:335
+#: includes/class-companies.php:48
+#: includes/class-settings.php:112
+msgid "Companies"
+msgstr ""
+
+#: includes/class-admin.php:102
+#: includes/class-plugin.php:100
+#: includes/class-settings-page.php:34
+#: assets/js/block.js:19
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: version
+#: includes/class-admin.php:111
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: includes/class-admin.php:119
+msgid "Free"
+msgstr ""
+
+#: includes/class-admin.php:123
+msgid "Plugin links"
+msgstr ""
+
+#: includes/class-admin.php:124
+msgid "Help"
+msgstr ""
+
+#: includes/class-admin.php:127
+msgid "Sections"
+msgstr ""
+
+#: includes/class-admin.php:193
+msgid "Company saved."
+msgstr ""
+
+#: includes/class-admin.php:194
+msgid "Company deleted. Its products now show the next value they inherit."
+msgstr ""
+
+#: includes/class-admin.php:230
+msgid "Products missing data"
+msgstr ""
+
+#. translators: 1: products missing data, 2: products checked
+#: includes/class-admin.php:236
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: includes/class-admin.php:243
+msgid "Check again"
+msgstr ""
+
+#: includes/class-admin.php:245
+msgid "Published products that are not virtual. Fastest way to fill the gaps: set the manufacturer in the brand or the category, or a default for the whole shop in the settings."
+msgstr ""
+
+#: includes/class-admin.php:247
+msgid "Required"
+msgstr ""
+
+#: includes/class-admin.php:247
+msgid "Must be on every product page."
+msgstr ""
+
+#: includes/class-admin.php:248
+msgid "Recommended"
+msgstr ""
+
+#: includes/class-admin.php:248
+msgid "Warnings and documents: needed when the product has risks or instructions."
+msgstr ""
+
+#: includes/class-admin.php:252
+msgid "Start with the companies: add the manufacturers, responsible persons and importers of your products."
+msgstr ""
+
+#: includes/class-admin.php:253
+#: includes/class-admin.php:381
+msgid "Add a company"
+msgstr ""
+
+#: includes/class-admin.php:257
+msgid "No product misses any data."
+msgstr ""
+
+#: includes/class-admin.php:262
+msgid "Product"
+msgstr ""
+
+#: includes/class-admin.php:263
+msgid "Missing"
+msgstr ""
+
+#: includes/class-admin.php:264
+#: includes/class-data.php:91
+msgid "Manufacturer"
+msgstr ""
+
+#: includes/class-admin.php:336
+msgid "Manufacturers, responsible persons in the EU and importers. Enter each one once, then pick it in products, brands, categories or the shop defaults."
+msgstr ""
+
+#: includes/class-admin.php:338
+msgid "No companies yet."
+msgstr ""
+
+#: includes/class-admin.php:343
+#: includes/class-admin.php:388
+msgid "Name"
+msgstr ""
+
+#: includes/class-admin.php:344
+msgid "Address"
+msgstr ""
+
+#: includes/class-admin.php:345
+msgid "Contact"
+msgstr ""
+
+#: includes/class-admin.php:363
+msgid "Outside the EU"
+msgstr ""
+
+#: includes/class-admin.php:370
+msgid "Edit"
+msgstr ""
+
+#: includes/class-admin.php:371
+msgid "Delete this company?"
+msgstr ""
+
+#: includes/class-admin.php:371
+msgid "Delete"
+msgstr ""
+
+#: includes/class-admin.php:381
+msgid "Edit company"
+msgstr ""
+
+#: includes/class-admin.php:392
+msgid "Postal address"
+msgstr ""
+
+#: includes/class-admin.php:396
+msgid "Country"
+msgstr ""
+
+#: includes/class-admin.php:399
+msgid "Choose a country"
+msgstr ""
+
+#: includes/class-admin.php:407
+msgid "Decides whether the company is in the EU."
+msgstr ""
+
+#: includes/class-admin.php:411
+msgid "E-mail"
+msgstr ""
+
+#: includes/class-admin.php:415
+msgid "Website"
+msgstr ""
+
+#: includes/class-admin.php:416
+msgid "An e-mail address or a website is needed."
+msgstr ""
+
+#: includes/class-admin.php:419
+msgid "Phone (optional)"
+msgstr ""
+
+#: includes/class-admin.php:424
+msgid "Save company"
+msgstr ""
+
+#: includes/class-admin.php:426
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-admin.php:441
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-companies.php:49
+msgid "Company"
+msgstr ""
+
+#: includes/class-companies.php:133
+msgid "Enter the name of the company."
+msgstr ""
+
+#: includes/class-companies.php:136
+msgid "Enter the postal address."
+msgstr ""
+
+#: includes/class-companies.php:139
+msgid "Enter an e-mail address or a website: the law asks for an electronic contact."
+msgstr ""
+
+#: includes/class-companies.php:142
+msgid "This company does not exist any more."
+msgstr ""
+
+#: includes/class-data.php:96
+msgid "Responsible person in the EU"
+msgstr ""
+
+#: includes/class-data.php:97
+#: includes/class-settings.php:116
+msgid "Needed when the manufacturer is outside the EU."
+msgstr ""
+
+#: includes/class-data.php:102
+msgid "Importer"
+msgstr ""
+
+#: includes/class-data.php:103
+msgid "The company that brings the product into the EU, if there is one."
+msgstr ""
+
+#: includes/class-data.php:108
+msgid "Type or model"
+msgstr ""
+
+#: includes/class-data.php:113
+msgid "Batch or serial number"
+msgstr ""
+
+#: includes/class-data.php:118
+msgid "Safety warnings"
+msgstr ""
+
+#: includes/class-data.php:119
+msgid "In the language of the shop, e.g. \"Not suitable for children under 3 years. Small parts.\""
+msgstr ""
+
+#: includes/class-data.php:124
+msgid "Safety information"
+msgstr ""
+
+#: includes/class-data.php:125
+msgid "How to use, store and dispose of the product safely."
+msgstr ""
+
+#: includes/class-data.php:130
+#: includes/class-product.php:46
+msgid "Documents"
+msgstr ""
+
+#: includes/class-data.php:131
+msgid "Manual, safety sheet, declaration of conformity (PDF)."
+msgstr ""
+
+#: includes/class-data.php:136
+msgid "Leave out of the checks"
+msgstr ""
+
+#: includes/class-data.php:137
+msgid "Not a consumer product, e.g. a service, a gift card or an antique."
+msgstr ""
+
+#: includes/class-data.php:324
+msgid "variation"
+msgstr ""
+
+#: includes/class-data.php:332
+msgid "product"
+msgstr ""
+
+#: includes/class-data.php:341
+#, php-format
+msgid "brand %s"
+msgstr ""
+
+#: includes/class-data.php:343
+#, php-format
+msgid "category %s"
+msgstr ""
+
+#: includes/class-data.php:350
+msgid "shop default"
+msgstr ""
+
+#: includes/class-data.php:515
+msgid "No manufacturer"
+msgstr ""
+
+#: includes/class-data.php:516
+msgid "Manufacturer outside the EU: no responsible person in the EU"
+msgstr ""
+
+#: includes/class-data.php:517
+msgid "No type, model, batch, SKU or GTIN"
+msgstr ""
+
+#: includes/class-data.php:518
+msgid "No product image"
+msgstr ""
+
+#: includes/class-data.php:519
+msgid "No safety warnings or information"
+msgstr ""
+
+#: includes/class-data.php:520
+msgid "No documents"
+msgstr ""
+
+#. translators: %d: number of documents
+#: includes/class-fields.php:34
+#, php-format
+msgid "%d document"
+msgid_plural "%d documents"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: value, 2: where it comes from, e.g. "category Toys"
+#: includes/class-fields.php:46
+#, php-format
+msgid "%1$s (from %2$s)"
+msgstr ""
+
+#. translators: %s: inherited value
+#. translators: %s: inherited documents
+#. translators: %s: inherited values
+#: includes/class-fields.php:65
+#: includes/class-fields.php:88
+#: includes/class-fields.php:104
+#, php-format
+msgid "Inherited: %s"
+msgstr ""
+
+#. translators: %s: inherited value
+#: includes/class-fields.php:65
+#: includes/class-settings.php:73
+msgid "None"
+msgstr ""
+
+#: includes/class-fields.php:85
+msgid "Add document"
+msgstr ""
+
+#: includes/class-fields.php:123
+#: includes/class-product.php:48
+msgid "Remove"
+msgstr ""
+
+#: includes/class-frontend.php:77
+msgid "SKU"
+msgstr ""
+
+#: includes/class-frontend.php:81
+msgid "GTIN, EAN, UPC or ISBN"
+msgstr ""
+
+#: includes/class-frontend.php:89
+#: includes/class-settings.php:102
+msgid "Product identification"
+msgstr ""
+
+#: includes/class-frontend.php:326
+msgid "Manufacturer, responsible person, warnings and documents of the product appear here."
+msgstr ""
+
+#: includes/class-plugin.php:30
+msgid "Product Safety (GPSR) needs WooCommerce."
+msgstr ""
+
+#: includes/class-plugin.php:90
+#: includes/class-product.php:61
+#: includes/class-product.php:200
+#: includes/class-settings.php:101
+msgid "Product safety"
+msgstr ""
+
+#: includes/class-product.php:47
+msgid "Add"
+msgstr ""
+
+#: includes/class-product.php:84
+msgid "Missing:"
+msgstr ""
+
+#: includes/class-product.php:86
+msgid "Everything required on every product page is there."
+msgstr ""
+
+#: includes/class-product.php:89
+msgid "Also missing, needed when the product has risks or instructions:"
+msgstr ""
+
+#: includes/class-product.php:148
+msgid "Empty fields take the value of the brand, then of the category, then the shop default."
+msgstr ""
+
+#: includes/class-product.php:149
+msgid "Manage companies"
+msgstr ""
+
+#: includes/class-product.php:200
+msgid "Empty = as in the product."
+msgstr ""
+
+#: includes/class-settings.php:80
+msgid "Product page"
+msgstr ""
+
+#: includes/class-settings.php:81
+msgid "Customers must see the manufacturer, the responsible person in the EU, the product identification and the warnings before they buy."
+msgstr ""
+
+#: includes/class-settings.php:86
+msgid "Show"
+msgstr ""
+
+#: includes/class-settings.php:89
+msgid "In a tab next to the description"
+msgstr ""
+
+#: includes/class-settings.php:90
+msgid "Under the add to cart button (classic themes)"
+msgstr ""
+
+#: includes/class-settings.php:91
+msgid "In both places"
+msgstr ""
+
+#: includes/class-settings.php:92
+msgid "Only where I put the block or the shortcode"
+msgstr ""
+
+#. translators: %s: shortcode
+#: includes/class-settings.php:96
+#, php-format
+msgid "Block themes show the tab in the \"Product Details\" block. You can also add the block \"Product safety (GPSR)\" to the product template, or the shortcode %s in a page builder."
+msgstr ""
+
+#: includes/class-settings.php:101
+msgid "Title"
+msgstr ""
+
+#: includes/class-settings.php:102
+msgid "Show the type or model, batch, SKU and GTIN"
+msgstr ""
+
+#: includes/class-settings.php:108
+msgid "Shop defaults"
+msgstr ""
+
+#. translators: %s: link to the companies
+#: includes/class-settings.php:111
+#, php-format
+msgid "For all products that have no value of their own, from their brand or from their category. Add companies first in %s."
+msgstr ""
+
+#: includes/class-settings.php:125
+msgid "Other"
+msgstr ""
+
+#: includes/class-settings.php:127
+msgid "When deleting the plugin"
+msgstr ""
+
+#: includes/class-settings.php:127
+msgid "Also delete the companies and the GPSR data of all products, brands and categories"
+msgstr ""
+
+#: includes/class-terms.php:63
+msgid "Products of this brand or category use these values when they have none of their own."
+msgstr ""
+
+#: includes/class-terms.php:71
+#: includes/class-terms.php:85
+msgid "Product safety (GPSR)"
+msgstr ""
+
+#: assets/js/block.js:21
+msgid "Show the title"
+msgstr ""
+
+#: assets/js/block.js:28
+msgid "Product ID"
+msgstr ""
+
+#: assets/js/block.js:29
+msgid "Empty = the product of the page."
+msgstr ""
+
+#: blocks/gpsr/block.json
+msgctxt "block title"
+msgid "Product safety (GPSR)"
+msgstr ""
+
+#: blocks/gpsr/block.json
+msgctxt "block description"
+msgid "Manufacturer, responsible person in the EU, product identification, safety warnings and documents of the product."
+msgstr ""
+
+#: blocks/gpsr/block.json
+msgctxt "block keyword"
+msgid "gpsr"
+msgstr ""
+
+#: blocks/gpsr/block.json
+msgctxt "block keyword"
+msgid "safety"
+msgstr ""
+
+#: blocks/gpsr/block.json
+msgctxt "block keyword"
+msgid "manufacturer"
+msgstr ""

@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wtyczkownia/gpsr",
+	"title": "Product safety (GPSR)",
+	"category": "woocommerce",
+	"icon": "shield",
+	"description": "Manufacturer, responsible person in the EU, product identification, safety warnings and documents of the product.",
+	"keywords": [ "gpsr", "safety", "manufacturer" ],
+	"textdomain": "wtyczkownia-gpsr",
+	"usesContext": [ "postId", "postType" ],
+	"attributes": {
+		"productId": { "type": "number", "default": 0 },
+		"showTitle": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true, "padding": true },
+		"typography": { "fontSize": true, "lineHeight": true },
+		"color": { "text": true, "background": true, "link": true }
+	},
+	"editorScript": "wtyczkownia-gpsr-block"
+}
